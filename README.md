@@ -123,7 +123,9 @@ I enjoy learning new technologies, working on hands-on projects, and developing 
 
 📌 Interested in my technical skills, education, and project experience?
 
-👉 [View My Resume](./S-Vyshnavi_Resume.pdf)
+👉 [View My Resume](## 📄 Resume
+
+[View My Resume](./S-Vyshnavi_Resume.pdf)
 
 ---
 
