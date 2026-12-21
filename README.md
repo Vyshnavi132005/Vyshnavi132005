@@ -204,13 +204,21 @@ A Python-based expense tracking project developed to strengthen programming, pro
 
 ---
 
+
 ## 📄 Resume
 
-Interested in my technical skills, education and hands-on project experience?
+Explore my technical skills, educational background and hands-on AWS Cloud and DevOps project experience.
+
+<div align="center">
 
 [![View Resume](https://img.shields.io/badge/View_My_Resume-2F81F7?style=for-the-badge&logo=readthedocs&logoColor=white)](./S-Vyshnavi_Resume.pdf)
 
+[![Download Resume](https://img.shields.io/badge/Download_Resume-238636?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Vyshnavi132005/Vyshnavi132005/main/S-Vyshnavi_Resume.pdf)
+
+</div>
+
 ---
+
 
 ## 📊 GitHub Statistics
 
