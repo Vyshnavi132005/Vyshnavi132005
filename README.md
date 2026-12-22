@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+AWS+Cloud+Engineer;DevOps+%26+Cloud+Infrastructure;Automation+%7C+Kubernetes+%7C+GitOps;Building+Skills+Through+Hands-on+Projects" alt="Typing Animation" />
 
-### AWS Cloud | DevOps | Infrastructure Automation
+### AWS Cloud | DevOps | Infrastructure Automation | Azure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vyshnavi-srikakulam/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vyshnavi132005)
@@ -24,7 +24,7 @@ I am a Computer Science Engineering graduate (2026) and an aspiring **AWS Cloud 
 I focus on developing practical technical skills through hands-on projects involving AWS Cloud, DevOps, container orchestration, infrastructure automation and observability.
 
 - 🎓 B.Tech in Computer Science and Engineering — 2026
-- ☁️ Hands-on experience with AWS cloud infrastructure
+- ☁️ Hands-on experience with AWS cloud infrastructure and Azure application deployment
 - ⚙️ Practicing DevOps, CI/CD and infrastructure automation
 - 🐳 Working with Docker and Kubernetes
 - 🏗️ Exploring Infrastructure as Code using Terraform and Ansible
@@ -55,6 +55,12 @@ I focus on developing practical technical skills through hands-on projects invol
 | Containers | EKS, ECR |
 | Automation & Management | EventBridge, Systems Manager |
 | Monitoring | CloudWatch |
+
+### Microsoft Azure
+
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+Hands-on Azure application deployment experience through the Melody Verse project.
 
 ### Programming & Databases
 
@@ -176,6 +182,20 @@ Implemented an end-to-end multi-tier E-Commerce application by integrating AWS i
 
 ---
 
+### 06 | Azure Melody Verse Application
+
+**Microsoft Azure · Cloud Application Deployment**
+
+- Implemented a music-themed web application deployment on Microsoft Azure.
+- Gained practical experience with Azure cloud application hosting.
+- Documented the project in GitHub for portfolio reference.
+
+**Deployment status:** Previously deployed on Azure. The live website is no longer available because the free-tier account was deleted.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=flat-square&logo=github)](https://github.com/Vyshnavi132005/azure-melody-verse-application)
+
+---
+
 ## 🐍 Python Projects
 
 ### Smart Expense Tracker
@@ -238,11 +258,7 @@ Explore my technical skills, educational background and hands-on AWS Cloud and D
 
 ## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vyshnavi132005&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
-
-</div>
+[View my GitHub contribution activity](https://github.com/Vyshnavi132005#contribution-activity)
 
 ---
 
