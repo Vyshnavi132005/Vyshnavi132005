@@ -626,13 +626,14 @@ Explore my educational background, technical skills, professional learning and h
 
 ---
 
-## 📈 Contribution Activity
+
+## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vyshnavi132005&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://ghchart.rshah.org/2F81F7/Vyshnavi132005" width="100%" alt="GitHub Contribution Chart"/>
 
-[![Contribution Activity](https://img.shields.io/badge/View_Contribution_Activity-181717?style=for-the-badge&logo=github)](https://github.com/Vyshnavi132005#contribution-activity)
+[![View Contributions](https://img.shields.io/badge/View_My_Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vyshnavi132005#contribution-activity)
 
 </div>
 
