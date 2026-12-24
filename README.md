@@ -126,7 +126,7 @@ Implemented an end-to-end AWS E-Commerce application by integrating cloud infras
 - AWS Systems Manager for EC2 management.
 - Prometheus and Grafana monitoring.
 
-[![View Project](https://img.shields.io/badge/View_Project-AWS_E--Commerce-181717?style=for-the-badge&logo=github)](https://github.com/Vyshnavi132005/aws-ecomerce-Application-Multiple-services)
+[![View Project](https://img.shields.io/badge/View_Project-AWS_E--Commerce-181717?style=for-the-badge&logo=github)](https://github.com/Vyshnavi132005/aws-multi-tier-ecommerce-deployment)
 
 ---
 
