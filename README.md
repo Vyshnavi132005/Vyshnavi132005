@@ -20,8 +20,9 @@ Passionate about building scalable, secure and reliable cloud infrastructure thr
 <div align="center">
 
 
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-334155?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./S-Vyshnavi_Resume%20%282%29.pdf)
-[![Download Resume](https://img.shields.io/badge/Resume-Download-475569?style=for-the-badge)](https://raw.githubusercontent.com/Vyshnavi132005/Vyshnavi132005/main/S-Vyshnavi_Resume%20%282%29.pdf)
+
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-334155?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./S-Vyshnavi_Resume.pdf)
+[![Download Resume](https://img.shields.io/badge/Resume-Download-475569?style=for-the-badge)](https://raw.githubusercontent.com/Vyshnavi132005/Vyshnavi132005/main/S-Vyshnavi_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vyshnavi-srikakulam/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vyshnavihoney08@gmail.com)
 
@@ -153,6 +154,7 @@ Amrita Sai Institute of Science and Technology
 ## 📄 Resume
 
 <div align="center">
+
 
 [![View Resume](https://img.shields.io/badge/View_Resume-PDF-334155?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./S-Vyshnavi_Resume.pdf)
 [![Download Resume](https://img.shields.io/badge/Download_Resume-PDF-475569?style=for-the-badge)](https://raw.githubusercontent.com/Vyshnavi132005/Vyshnavi132005/main/S-Vyshnavi_Resume.pdf)
